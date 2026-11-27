@@ -1,3 +1,11 @@
+
+NOTE: 
+The goals of this project were achieved on 26 November 2026, with the formal release of [Marlin 2.1.3.](https://github.com/MarlinFirmware/Marlin/releases/tag/2.1.3)
+
+This CR6Community Marlin firmware project is now retired.  
+So long, and thanks for all the fish!!
+
+----
 # Community firmware for the Creality CR-6 3D printer
 
 **The firmware Assets on this branch are precompiled for the stock configurations of the Creality CR-6 SE and CR-6 MAX printers only.**
